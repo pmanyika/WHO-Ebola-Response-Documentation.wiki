@@ -1,8 +1,9 @@
 
-
+https://ago-item-storage.s3.amazonaws.com/875d828d9a1a48c1b8209e7b99feeef9/WHO_Ebola_Agencies.jpg?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416945219&Signature=bzThJziUVyDMHgWfVzKSglwpZpc%3D
  
-# WHO Ebola Response Information Products
-System Overview
+                        # WHO Ebola Response Information Products
+                                  System Overview
+
 In order to support the required products, several custom JavaScript applications have been developed.  All info products can be accessed in their most up to date instances through the ArcGIS GitHub team, Ebola Response (https://github.com/orgs/ArcGIS/teams/ebola-response/repositories).  Any current member of the team can grant access to others in these repositories.
 Release Cycle
 QA Lead: Patrick Manyika

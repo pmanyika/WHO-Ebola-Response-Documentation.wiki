@@ -1,14 +1,14 @@
-##Map Gallery
+#Map Gallery
 
-[https://github.com/ArcGIS/WHO-MapGallery]
+https://github.com/ArcGIS/WHO-MapGallery
 
-*Note: This application contains the only proxy for the suite, which is shared across applications.
-
-![User Framework](https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416954345&Signature=P2u7SjCTbNjxS%2Fx3Uf6iQB3XMYU%3D0)
+**Note: This application contains the only proxy for the suite, which is shared across applications.**
 
 A central portal to display information to UNMEER personnel as well as the general public.  Based off of the ArcGIS Web App Builder with the following custom widgets and changes:
 
-* Browse Maps (widgets/WebMapLoader)
+##Widgets and Changes
+
+* **Browse Maps (widgets/WebMapLoader)**
   * Displays a list of web maps, applications, documents, and images from portal organized by group name
 
   * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
@@ -18,50 +18,52 @@ A central portal to display information to UNMEER personnel as well as the gener
   * Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
 
   * Designed to load on application load
-* Self Service Mapping (widgets/MapRequestForm)
+* **Self Service Mapping (widgets/MapRequestForm)**
   * Uses a GPTool tp allow the user to request maps(PNG)  to be emailed to their account 
   * Users can filter by map name
   * Maps are organized by a pre-configured spec
-* Layer Loader (widgets/LayerLoader)
+* **Layer Loader (widgets/LayerLoader)**
   * Displays layers that can be added to the map one at a time
   * Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
-* Layer List
+* **Layer List**
   * Modified to keep track of layers added beyond the initial web map
   * Added listeners to keep track of layer visibility
-* Attribute Table
+* **Attribute Table**
   * Modified to allow table view for layers added after initial web map
   * Adjusts to larger percentage of application height on smaller resolutions
-* Coordinate
+* **Coordinate**
   * Was modified to show Lat, Lon coordinates regardless of base map projection.
-* Splash
+* **Splash**
   * Repurposed to handle initial user login prompt
   * Allows users to either sign-in or continue as a guest
-* Header Controller
+* **Header Controller**
   * Now allows configurable sizing and positioning of widget panes
-* Request Access Page
+* **Request Access Page**
   * Provides a form for users to request access beyond the initial guest offerings
   * Populates a blank email message to ebolamaps@who.int with form details
-* Application has been themed and styled with custom WHO graphics and layout
+* **Application has been themed and styled with custom WHO graphics and layout**
 
 ##Configuration Files
 
 ### Proxy.config
+
 XML File containing security settings for the product suite’s proxy page.  For more details see: 
 https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
 
 ### Config.json
-|Property	Description
-|theme	Description of theme object (should not be changed)
-|portalUrl	URL for the AGOL Organization being used
-|title	Main application title
-|appId	AGOL Application ID
-|logo	Path to header logo image
-|geometryService	URL for any widgets that may use a geometry service
-|links	A list of link objects to be displayed in the upper right header
-|•	label: Text to be displayed
-|•	url: Link to be used
-|•	restricted: If true, the link will only be displayed to registered users
-|widgetOnScreen	
+
+|Property	|Description
+|theme	|Description of theme object (should not be changed)
+|portalUrl|	URL for the AGOL Organization being used
+|title	|Main application title
+|appId	|AGOL Application ID
+|logo	|Path to header logo image
+|geometryService|	URL for any widgets that may use a geometry service
+|links	|A list of link objects to be displayed in the upper right header
+•	label: Text to be displayed
+•	url: Link to be used
+•	restricted: If true, the link will only be displayed to registered users
+|widgetOnScreen|	
 	panel: Object describing the main panel object (should not be changed)
 	widgets: Array of widget objects controlling which widgets will be placed in the application:
 •	uri: Path to the widget class
@@ -73,7 +75,7 @@ https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
 •	label: Text to be displayed on widget toggle button
 •	visible: Controls whether a widget is active on application load
 •	config: Allows a separate configuration file or objectto be used (other than the widget folder’s config.json)
-map	Options to control the map:
+|map	|Options to control the map:
 •	3D: If true, the application can use 3D Maps (not supported)
 •	2D: If true, the application can use 2D Maps
 •	position: Map layout within the application
@@ -81,11 +83,11 @@ map	Options to control the map:
 •	mapOptions: Object to be passed into the esri.Map constructor function.  For more details, see: https://developers.arcgis.com/javascript/jsapi/map-amd.html#map1
 •	id: Map Widget ID
 •	portalUrl: URL to use when connecting to AGOL
-widgetPool	Options to control widgets being displayed using the application’s paneling system:
+|widgetPool|	Options to control widgets being displayed using the application’s paneling system:
 •	panel: Main Panel Widget Object (should not be changed)
 •	widgets: An array of widgets to be contained within panels.  For more details see the widgetOnScreen.widgets array configuration.
-isWebTier	If this is true, appid and AGOL authentication controls will not be used.
-httpProxy	Options to control proxy usage:
+|isWebTier|	If this is true, appid and AGOL authentication controls will not be used.
+|httpProxy|	Options to control proxy usage:
 •	useProxy: If true, the application will use a proxy page if CORS fails
 •	url: Proxy Page URL
 

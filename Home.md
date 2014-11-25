@@ -75,7 +75,7 @@ A central portal to display information to UNMEER personnel as well as the gener
 * * Displays a list of web maps, applications, documents, and images from portal organizaed by group name
 * * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
 
-* Groups are filtered by permission level and organization id (search query is configurable)
+*       Groups are filtered by permission level and organization id (search query is configurable)
 * 	Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
 * 	Designed to load on application load
 * 	Self Service Mapping (widgets/MapRequestForm)
@@ -85,23 +85,23 @@ A central portal to display information to UNMEER personnel as well as the gener
 * 	Layer Loader (widgets/LayerLoader)
 * 	Displays layers that can be added to the map one at a time
 * 	Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
-•	Layer List
-o	Modified to keep track of layers added beyond the initial web map
-o	Added listeners to keep track of layer visibility
-•	Attribute Table
-o	Modified to allow table view for layers added after initial web map
-o	Adjusts to larger percentage of application height on smaller resolutions
-•	Coordinate
-o	Was modified to show Lat, Lon coordinates regardless of base map projection.
-•	Splash
-o	Repurposed to handle initial user login prompt
-o	Allows users to either sign-in or continue as a guest
-•	Header Controller
-o	Now allows configurable sizing and positioning of widget panes
-•	Request Access Page
-o	Provides a form for users to request access beyond the initial guest offerings
-o	Populates a blank email message to ebolamaps@who.int with form details
-•	Application has been themed and styled with custom WHO graphics and layout
+* Layer List
+* 	Modified to keep track of layers added beyond the initial web map
+* 	Added listeners to keep track of layer visibility
+* 	Attribute Table
+* 	Modified to allow table view for layers added after initial web map
+* 	Adjusts to larger percentage of application height on smaller resolutions
+* 	Coordinate
+* 	Was modified to show Lat, Lon coordinates regardless of base map projection.
+* 	Splash
+* 	Repurposed to handle initial user login prompt
+* 	Allows users to either sign-in or continue as a guest
+* 	Header Controller
+* 	Now allows configurable sizing and positioning of widget panes
+* 	Request Access Page
+* 	Provides a form for users to request access beyond the initial guest offerings
+* 	Populates a blank email message to ebolamaps@who.int with form details
+* 	Application has been themed and styled with custom WHO graphics and layout
 Configuration Files
 Proxy.config
 XML File containing security settings for the product suite’s proxy page.  For more details see: https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md

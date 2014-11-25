@@ -11,10 +11,10 @@ Managed Services Lead: Shridar Karra
 ## Phase 1 – Daily / Bi-weekly Releases (Current Phase)
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub
 2.	Releases are emailed to QA, who will test applications in the following browsers
-1. a.	IE 9+
-1. b.	Firefox
-1. c.	Chrome
-1. d.	Safari
+* a.	IE 9+
+* b.	Firefox
+* c.	Chrome
+* d.	Safari
 3.	Releases are marked as either pass or fail
 a.	Pass: Email releases to managed services for immediate release
 b.	Fail: Return release to development; return to step one

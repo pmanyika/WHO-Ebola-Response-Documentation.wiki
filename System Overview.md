@@ -9,15 +9,12 @@
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub
 2.	Releases are emailed to QA, who will test applications in the following browsers
 
-*  IE 9+
+* IE 9+
+* Firefox
+* Chrome
+* Safari
 
-*  Firefox
-
-*  Chrome
-
-*  Safari
-
-3. Releases are marked as either pass or fail
+1. Releases are marked as either pass or fail
 
 * Pass: Email releases to managed services for immediate release
 

@@ -111,18 +111,18 @@ XML File containing security settings for the product suite’s proxy page.  For
 https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
 
 ### Config.json
-Property	Description
-theme	Description of theme object (should not be changed)
-portalUrl	URL for the AGOL Organization being used
-title	Main application title
-appId	AGOL Application ID
-logo	Path to header logo image
-geometryService	URL for any widgets that may use a geometry service
-links	A list of link objects to be displayed in the upper right header
-•	label: Text to be displayed
-•	url: Link to be used
-•	restricted: If true, the link will only be displayed to registered users
-widgetOnScreen	
+|Property	Description
+|theme	Description of theme object (should not be changed)
+|portalUrl	URL for the AGOL Organization being used
+|title	Main application title
+|appId	AGOL Application ID
+|logo	Path to header logo image
+|geometryService	URL for any widgets that may use a geometry service
+|links	A list of link objects to be displayed in the upper right header
+|•	label: Text to be displayed
+|•	url: Link to be used
+|•	restricted: If true, the link will only be displayed to registered users
+|widgetOnScreen	
 	panel: Object describing the main panel object (should not be changed)
 	widgets: Array of widget objects controlling which widgets will be placed in the application:
 •	uri: Path to the widget class

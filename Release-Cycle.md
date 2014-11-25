@@ -1,5 +1,3 @@
-## Release Cycle
-
 **QA Lead:** Patrick Manyika
 
 **Managed Services Lead:** Shridar Karra

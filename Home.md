@@ -75,16 +75,16 @@ A central portal to display information to UNMEER personnel as well as the gener
 * * Displays a list of web maps, applications, documents, and images from portal organizaed by group name
 * * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
 
-o	Groups are filtered by permission level and organization id (search query is configurable)
-o	Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
-o	Designed to load on application load
-•	Self Service Mapping (widgets/MapRequestForm)
-o	Uses a GPTool tp allow the user to request maps(PNG)  to be emailed to their account 
-o	Users can filter by map name
-o	Maps are organized by a pre-configured spec
-•	Layer Loader (widgets/LayerLoader)
-o	Displays layers that can be added to the map one at a time
-o	Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
+* Groups are filtered by permission level and organization id (search query is configurable)
+* 	Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
+* 	Designed to load on application load
+* 	Self Service Mapping (widgets/MapRequestForm)
+* 	Uses a GPTool tp allow the user to request maps(PNG)  to be emailed to their account 
+* 	Users can filter by map name
+* 	Maps are organized by a pre-configured spec
+* 	Layer Loader (widgets/LayerLoader)
+* 	Displays layers that can be added to the map one at a time
+* 	Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
 •	Layer List
 o	Modified to keep track of layers added beyond the initial web map
 o	Added listeners to keep track of layer visibility

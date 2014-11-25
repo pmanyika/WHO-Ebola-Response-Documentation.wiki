@@ -8,7 +8,7 @@ Release Cycle
 QA Lead: Patrick Manyika
 Managed Services Lead: Shridar Karra
 
-Phase 1 – Daily / Bi-weekly Releases (Current Phase)
+## Phase 1 – Daily / Bi-weekly Releases (Current Phase)
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub
 2.	Releases are emailed to QA, who will test applications in the following browsers
 a.	IE 9+

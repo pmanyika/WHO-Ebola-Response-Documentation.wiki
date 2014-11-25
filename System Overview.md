@@ -1,5 +1,9 @@
 # System Overview
 
+In order to support the required products, several custom JavaScript applications have been developed.  All info products can be accessed in their most up to date instances through the ArcGIS GitHub team, Ebola Response (https://github.com/orgs/ArcGIS/teams/ebola-response/repositories). 
+
+Any current member of the team can grant access to others in these repositories.
+
 ## Release Cycle
 **QA Lead:** Patrick Manyika
 

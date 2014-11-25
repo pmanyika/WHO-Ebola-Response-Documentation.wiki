@@ -1,6 +1,3 @@
-
-![](https://ago-item-storage.s3.amazonaws.com/875d828d9a1a48c1b8209e7b99feeef9/WHO_Ebola_Agencies.jpg?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416945219&Signature=bzThJziUVyDMHgWfVzKSglwpZpc%3D)
- 
 # WHO Global Ebola Response Monitoring and Mapping System User Guide
 ## System Overview
 
@@ -51,27 +48,33 @@ In production, there will be two endpoints to be maintained:
 
 When ready for deployment, each application should be deployed to the following URLs:
 
-###Application	GitHub Name URLs
-
-###Map Gallery	WHO-MapGallery	
-http://maps.who.int/MapGallery
-
-###Simple Template WHO-simple-viewer-template	
-http://maps.who.int/SimpleViewer_WHO
-
-###Time Enabled Template WHO-timeaware-template	
-http://ebolamaps.who.int/time-aware-template_WHO
-http://maps.who.int/time-aware-template_WHO
-
-###Map Journal Template WHO-MapJournal	
-http://ebolamaps.who.int/MapJournal
-http://maps.who.int/MapJournal
-
-###Network Analysis Tool WHO-network-analysis	
+|Application  	|GitHub Name |URLs
+|               |            | 
+|               |            |
+|               |            |
+|               |            |
+|               |            |
+|               |            |
+|Map Gallery	WHO-MapGallery	
+|http://maps.who.int/MapGallery
+|
+|Simple Template WHO-simple-viewer-template	
+|http://maps.who.int/SimpleViewer_WHO
+|
+|Time Enabled Template WHO-timeaware-template	
+|http://ebolamaps.who.int/time-aware-template_WHO
+|http://maps.who.int/time-aware-template_WHO
+|
+|Map Journal Template WHO-MapJournal	
+|http://ebolamaps.who.int/MapJournal
+|http://maps.who.int/MapJournal
+|
+Network Analysis Tool WHO-network-analysis	
 http://ebolamaps.who.int/NetworkAnalysis
 
-###Summary Counts WHO-EpiLine-map-template	
+Summary Counts WHO-EpiLine-map-template	
 http://ebolamaps.who.int/SummaryCounts
+
 
 ##Map Gallery
 
@@ -79,7 +82,7 @@ http://ebolamaps.who.int/SummaryCounts
 
 *Note: This application contains the only proxy for the suite, which is shared across applications.
 
-![](https://ago-item storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416941803&Signature=gWGELQNt9ywen0dn%2B484Kx8IspY%3D)
+![User Framework](https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416954345&Signature=P2u7SjCTbNjxS%2Fx3Uf6iQB3XMYU%3D0)
 
 A central portal to display information to UNMEER personnel as well as the general public.  Based off of the ArcGIS Web App Builder with the following custom widgets and changes:
 
@@ -101,28 +104,30 @@ A central portal to display information to UNMEER personnel as well as the gener
   * Displays layers that can be added to the map one at a time
   * Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
 * Layer List
-* 	Modified to keep track of layers added beyond the initial web map
-* 	Added listeners to keep track of layer visibility
-* 	Attribute Table
-* 	Modified to allow table view for layers added after initial web map
-* 	Adjusts to larger percentage of application height on smaller resolutions
-* 	Coordinate
-* 	Was modified to show Lat, Lon coordinates regardless of base map projection.
-* 	Splash
-* 	Repurposed to handle initial user login prompt
-* 	Allows users to either sign-in or continue as a guest
-* 	Header Controller
-* 	Now allows configurable sizing and positioning of widget panes
-* 	Request Access Page
-* 	Provides a form for users to request access beyond the initial guest offerings
-* 	Populates a blank email message to ebolamaps@who.int with form details
-* 	Application has been themed and styled with custom WHO graphics and layout
+  * Modified to keep track of layers added beyond the initial web map
+  * Added listeners to keep track of layer visibility
+* Attribute Table
+  * Modified to allow table view for layers added after initial web map
+  * Adjusts to larger percentage of application height on smaller resolutions
+* Coordinate
+  * Was modified to show Lat, Lon coordinates regardless of base map projection.
+* Splash
+  * Repurposed to handle initial user login prompt
+  * Allows users to either sign-in or continue as a guest
+* Header Controller
+  * Now allows configurable sizing and positioning of widget panes
+* Request Access Page
+  * Provides a form for users to request access beyond the initial guest offerings
+  * Populates a blank email message to ebolamaps@who.int with form details
+* Application has been themed and styled with custom WHO graphics and layout
 
 ##Configuration Files
 
-Proxy.config
-XML File containing security settings for the product suite’s proxy page.  For more details see: https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
-Config.json
+### Proxy.config
+XML File containing security settings for the product suite’s proxy page.  For more details see: 
+https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
+
+### Config.json
 Property	Description
 theme	Description of theme object (should not be changed)
 portalUrl	URL for the AGOL Organization being used
@@ -284,7 +289,7 @@ Property	Description
 webmap	Web Map to be loaded
 appid	AGOL Application ID
 
-Time Enabled Template
+## Time Enabled Template
 https://github.com/ArcGIS/WHO-timeaware-template
 Based off of the ESRI Time Aware Template (https://github.com/Esri/time-aware-template), but with the following changes:
 •	Custom theme and layout for WHO.
@@ -292,7 +297,7 @@ Based off of the ESRI Time Aware Template (https://github.com/Esri/time-aware-te
 o	If dynamic, we iterate over all time enabled layers
 o	A new feature layer is created for each layer in SNAPSHOT mode (to enable fast animation)
 o	Time slider play interval is set to 750 milliseconds for smooth playback
-Configuration Files
+### Configuration Files
 Index.html -> defaults
 Property	Description
 webmap	Default webmap to be loaded when no parameter is specified
@@ -312,7 +317,7 @@ Property	Description
 webmap	Web Map to be loaded
 appid	AGOL Application ID
 
-Map Journal Template
+## Map Journal Template
 https://github.com/ArcGIS/WHO-MapJournal
 Based off of the ESRI Map Journal Storytelling Template (https://github.com/Esri/map-journal-storytelling-template-js), but with the following changes:
 •	ESRI logo has been replaced with a WHO banner
@@ -320,7 +325,9 @@ Based off of the ESRI Map Journal Storytelling Template (https://github.com/Esri
 •	CSS customized and cleaned for WHO specific needs
 •	Modified JavaScript to allow public map journals created from AGOL, but with an externally hosted template
 •	/MapJournal will search AGOL and redirect to the most recent, publicly available, Ebola Situation Report Map Journal
-Configuration Files
+
+### Configuration Files
+
 Index.html -> configOptions
 Property	Description
 authorizedOwners	Only AGOL applications created by a user in this array can be used to create Map Journals.
@@ -376,7 +383,7 @@ serviceAreaTaskUrl	URL to use for Service Area Analysis
 URL Parameters
 Property	Description
 webmap	Web Map to be loaded
-Summary Counts (Future: EpiLine Map Template)
+## Summary Counts (Future: EpiLine Map Template)
 https://github.com/ArcGIS/WHO-EpiLine-map-template
 Based on an application developed by Richie Carmichael of the Applied Prototypes Lab:
 •	Loads a time enabled feature layer for animation with the following statistics grouped by week:

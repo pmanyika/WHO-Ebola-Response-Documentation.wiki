@@ -46,7 +46,6 @@ When ready for deployment, each application should be deployed to the following 
 ###Application	GitHub Name URLs
 
 ###Map Gallery	WHO-MapGallery	
-http://ebolamaps.who.int/MapGallery
 http://maps.who.int/MapGallery
 
 ###Simple Template WHO-simple-viewer-template	
@@ -66,9 +65,6 @@ http://ebolamaps.who.int/NetworkAnalysis
 ###Summary Counts WHO-EpiLine-map-template	
 http://ebolamaps.who.int/SummaryCounts
 
-###Map Gallery
-https://github.com/ArcGIS/WHO-MapGallery
-
 *Note: This application contains the only proxy for the suite, which is shared across applications.
 
 ![](https://ago-item storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416941803&Signature=gWGELQNt9ywen0dn%2B484Kx8IspY%3D)
@@ -76,7 +72,8 @@ https://github.com/ArcGIS/WHO-MapGallery
 A central portal to display information to UNMEER personnel as well as the general public.  Based off of the ArcGIS Web App Builder with the following custom widgets and changes:
 * * Browse Maps (widgets/WebMapLoader)
 * * Displays a list of web maps, applications, documents, and images from portal organizaed by group name
-* * Web Maps can be loaded through the application with layers propagating to all relevant application widgets
+* * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
+
 o	Groups are filtered by permission level and organization id (search query is configurable)
 o	Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
 o	Designed to load on application load

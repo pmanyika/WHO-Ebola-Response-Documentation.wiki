@@ -77,7 +77,7 @@ http://ebolamaps.who.int/SummaryCounts
 
 A central portal to display information to UNMEER personnel as well as the general public.  Based off of the ArcGIS Web App Builder with the following custom widgets and changes:
 * * Browse Maps (widgets/WebMapLoader)
-* * Displays a list of web maps, applications, documents, and images from portal organizaed by group name
+* * Displays a list of web maps, applications, documents, and images from portal organized by group name
 * * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
 
 *       Groups are filtered by permission level and organization id (search query is configurable)
@@ -107,7 +107,9 @@ A central portal to display information to UNMEER personnel as well as the gener
 * 	Provides a form for users to request access beyond the initial guest offerings
 * 	Populates a blank email message to ebolamaps@who.int with form details
 * 	Application has been themed and styled with custom WHO graphics and layout
-Configuration Files
+
+##Configuration Files
+
 Proxy.config
 XML File containing security settings for the product suite’s proxy page.  For more details see: https://github.com/Esri/resource-proxy/blob/master/DotNet/README.md
 Config.json

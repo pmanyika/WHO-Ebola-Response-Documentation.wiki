@@ -1,4 +1,4 @@
-![](https://ago-item-
+
 
  
 WHO Ebola Response Information Products
@@ -391,7 +391,7 @@ LABELS.AGES	Age bin labels (e.g. “60 and over”, “45 to 60”, etc.)
 TOOLTIP_TEMPLATE	Text to be displayed when a user hovers over specific items in the primary bar graph.
 
 
-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416937323&Signature=FGBzBUYAd%2FvAVOBOm4B41%2FbZW8o%3D)
+![](https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416937323&Signature=FGBzBUYAd%2FvAVOBOm4B41%2FbZW8o%3D)
 
 
 # Infrastructure

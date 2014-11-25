@@ -49,8 +49,7 @@ Network Analysis Tool	WHO-network-analysis	http://ebolamaps.who.int/NetworkAnaly
 
 Summary Counts	WHO-EpiLine-map-template	http://ebolamaps.who.int/SummaryCounts
 
-https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416941803&Signature=gWGELQNt9ywen0dn%2B484Kx8IspY%3D
-
+![](https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416941803&Signature=gWGELQNt9ywen0dn%2B484Kx8IspY%3D)
 Map Gallery
 https://github.com/ArcGIS/WHO-MapGallery
 Note: This application contains the only proxy for the suite, which is shared across applications

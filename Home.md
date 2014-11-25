@@ -18,13 +18,13 @@ Any current member of the team can grant access to others in these repositories.
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub
 2.	Releases are emailed to QA, who will test applications in the following browsers
 
-* IE 9+
+*  IE 9+
 
-* Firefox
+*  Firefox
 
-* Chrome
+*  Chrome
 
-* Safari
+*  Safari
 
 3.	Releases are marked as either pass or fail
 
@@ -37,59 +37,68 @@ Any current member of the team can grant access to others in these repositories.
 •	A more formal schedule for releases, QA, and deployments should be establishedE.g. Release Friday; QA and •	Bug Fixes by Wednesday; Deployment the following Friday
 
 ### Phase 3 – Semi-automated Deployment
-•	Release tags occur automatically within GitHub at a regular interval.
-•	Tags trigger an automatic build and deployment to test server
-•	QA reviews applications (with regression checks)
-•	Release name is passed into script for automated deployment
-•	Final Manual QA Review
+* Release tags occur automatically within GitHub at a regular interval.
+* Tags trigger an automatic build and deployment to test server
+* QA reviews applications (with regression checks)
+* Release name is passed into script for automated deployment
+* Final Manual QA Review
 
-Production URL Mappings
+## Production URL Mappings
 In production, there will be two endpoints to be maintained:
-•	ebolamaps.who.int: for UNMEER release only
-•	maps.who.int: for release to the general public
+* ebolamaps.who.int: for UNMEER release only
+* maps.who.int: for release to the general public
+
 When ready for deployment, each application should be deployed to the following URLs:
 
-####Application	GitHub Name URLs
+###Application	GitHub Name URLs
 
-####Map Gallery	WHO-MapGallery	
+###Map Gallery	WHO-MapGallery	
 http://maps.who.int/MapGallery
 
-####Simple Template WHO-simple-viewer-template	
+###Simple Template WHO-simple-viewer-template	
 http://maps.who.int/SimpleViewer_WHO
 
-####Time Enabled Template WHO-timeaware-template	
+###Time Enabled Template WHO-timeaware-template	
 http://ebolamaps.who.int/time-aware-template_WHO
 http://maps.who.int/time-aware-template_WHO
 
-####Map Journal Template WHO-MapJournal	
+###Map Journal Template WHO-MapJournal	
 http://ebolamaps.who.int/MapJournal
 http://maps.who.int/MapJournal
 
-####Network Analysis Tool WHO-network-analysis	
+###Network Analysis Tool WHO-network-analysis	
 http://ebolamaps.who.int/NetworkAnalysis
 
-####Summary Counts WHO-EpiLine-map-template	
+###Summary Counts WHO-EpiLine-map-template	
 http://ebolamaps.who.int/SummaryCounts
+
+##Map Gallery
+
+[https://github.com/ArcGIS/WHO-MapGallery]
 
 *Note: This application contains the only proxy for the suite, which is shared across applications.
 
 ![](https://ago-item storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416941803&Signature=gWGELQNt9ywen0dn%2B484Kx8IspY%3D)
 
 A central portal to display information to UNMEER personnel as well as the general public.  Based off of the ArcGIS Web App Builder with the following custom widgets and changes:
-* * Browse Maps (widgets/WebMapLoader)
-* * Displays a list of web maps, applications, documents, and images from portal organized by group name
-* * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
 
-*       Groups are filtered by permission level and organization id (search query is configurable)
-* 	Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
-* 	Designed to load on application load
-* 	Self Service Mapping (widgets/MapRequestForm)
-* 	Uses a GPTool tp allow the user to request maps(PNG)  to be emailed to their account 
-* 	Users can filter by map name
-* 	Maps are organized by a pre-configured spec
-* 	Layer Loader (widgets/LayerLoader)
-* 	Displays layers that can be added to the map one at a time
-* 	Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
+* Browse Maps (widgets/WebMapLoader)
+  * Displays a list of web maps, applications, documents, and images from portal organized by group name
+
+  * Web Maps can be loaded through the application with layers propagating to all relevant application widget 
+
+  * Groups are filtered by permission level and organization id (search query is configurable)
+
+  * Can also display Dijit Widgets in place of AGOL item tiles (self-service mapping)
+
+  * Designed to load on application load
+* Self Service Mapping (widgets/MapRequestForm)
+  * Uses a GPTool tp allow the user to request maps(PNG)  to be emailed to their account 
+  * Users can filter by map name
+  * Maps are organized by a pre-configured spec
+* Layer Loader (widgets/LayerLoader)
+  * Displays layers that can be added to the map one at a time
+  * Allows feature, dynamic, and tiled services, as well as groups of tiled services to be displayed as one layer
 * Layer List
 * 	Modified to keep track of layers added beyond the initial web map
 * 	Added listeners to keep track of layer visibility

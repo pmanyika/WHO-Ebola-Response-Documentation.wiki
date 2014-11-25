@@ -18,16 +18,19 @@ d.	Safari
 3.	Releases are marked as either pass or fail
 a.	Pass: Email releases to managed services for immediate release
 b.	Fail: Return release to development; return to step one
+
 ## Phase 2 – Weekly Releases
 •	Same release process as Phase One.
 •	A more formal schedule for releases, QA, and deployments should be established
 o	E.g. Release Friday; QA and Bug Fixes by Wednesday; Deployment the following Friday
+
 ## Phase 3 – Semi-automated Deployment
 •	Release tags occur automatically within GitHub at a regular interval.
 •	Tags trigger an automatic build and deployment to test server
 •	QA reviews applications (with regression checks)
 •	Release name is passed into script for automated deployment
 •	Final Manual QA Review
+
 Production URL Mappings
 In production, there will be two endpoints to be maintained:
 •	ebolamaps.who.int: for UNMEER release only

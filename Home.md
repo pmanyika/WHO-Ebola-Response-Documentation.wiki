@@ -4,10 +4,15 @@
 # WHO Global Ebola Response Monitoring and Mapping System User Guide
 ## System Overview
 
-In order to support the required products, several custom JavaScript applications have been developed.  All info products can be accessed in their most up to date instances through the ArcGIS GitHub team, Ebola Response (https://github.com/orgs/ArcGIS/teams/ebola-response/repositories).  Any current member of the team can grant access to others in these repositories.
-Release Cycle
-QA Lead: Patrick Manyika
-Managed Services Lead: Shridar Karra
+In order to support the required products, several custom JavaScript applications have been developed.  All info products can be accessed in their most up to date instances through the ArcGIS GitHub team, Ebola Response (https://github.com/orgs/ArcGIS/teams/ebola-response/repositories). 
+
+Any current member of the team can grant access to others in these repositories.
+
+### Release Cycle
+
+**QA Lead:** Patrick Manyika
+
+**Managed Services Lead:** Shridar Karra
 
 ## Phase 1 – Daily / Bi-weekly Releases (Current Phase)
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub

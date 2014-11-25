@@ -1,1 +1,1 @@
-![](http://cardinalmark.com/wp-content/uploads/2014/01/ESRI_Logo.jpg)
+![](https://ago-item-storage.s3.amazonaws.com/7d1cd9afea48484299b86727076e5611/WHO_Ebola_Response_User_Manual_Framework.JPG?AWSAccessKeyId=AKIAJS2Y2E72HYCOE7BA&Expires=1416937323&Signature=FGBzBUYAd%2FvAVOBOm4B41%2FbZW8o%3D)

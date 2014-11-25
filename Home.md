@@ -8,13 +8,13 @@ In order to support the required products, several custom JavaScript application
 
 Any current member of the team can grant access to others in these repositories.
 
-### Release Cycle
+## Release Cycle
 
 **QA Lead:** Patrick Manyika
 
 **Managed Services Lead:** Shridar Karra
 
-## Phase 1 – Daily / Bi-weekly Releases (Current Phase)
+### Phase 1 – Daily / Bi-weekly Releases (Current Phase)
 1.	Every day or twice a week, release tags are created on any app with an update in GitHub
 2.	Releases are emailed to QA, who will test applications in the following browsers
 
@@ -32,11 +32,11 @@ Any current member of the team can grant access to others in these repositories.
 
 * Fail: Return release to development; return to step one
 
-## Phase 2 – Weekly Releases
+### Phase 2 – Weekly Releases
 •	Same release process as Phase One.
 •	A more formal schedule for releases, QA, and deployments should be establishedE.g. Release Friday; QA and •	Bug Fixes by Wednesday; Deployment the following Friday
 
-## Phase 3 – Semi-automated Deployment
+### Phase 3 – Semi-automated Deployment
 •	Release tags occur automatically within GitHub at a regular interval.
 •	Tags trigger an automatic build and deployment to test server
 •	QA reviews applications (with regression checks)
@@ -49,26 +49,26 @@ In production, there will be two endpoints to be maintained:
 •	maps.who.int: for release to the general public
 When ready for deployment, each application should be deployed to the following URLs:
 
-###Application	GitHub Name URLs
+####Application	GitHub Name URLs
 
-###Map Gallery	WHO-MapGallery	
+####Map Gallery	WHO-MapGallery	
 http://maps.who.int/MapGallery
 
-###Simple Template WHO-simple-viewer-template	
+####Simple Template WHO-simple-viewer-template	
 http://maps.who.int/SimpleViewer_WHO
 
-###Time Enabled Template WHO-timeaware-template	
+####Time Enabled Template WHO-timeaware-template	
 http://ebolamaps.who.int/time-aware-template_WHO
 http://maps.who.int/time-aware-template_WHO
 
-###Map Journal Template WHO-MapJournal	
+####Map Journal Template WHO-MapJournal	
 http://ebolamaps.who.int/MapJournal
 http://maps.who.int/MapJournal
 
-###Network Analysis Tool WHO-network-analysis	
+####Network Analysis Tool WHO-network-analysis	
 http://ebolamaps.who.int/NetworkAnalysis
 
-###Summary Counts WHO-EpiLine-map-template	
+####Summary Counts WHO-EpiLine-map-template	
 http://ebolamaps.who.int/SummaryCounts
 
 *Note: This application contains the only proxy for the suite, which is shared across applications.
